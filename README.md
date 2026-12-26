@@ -175,12 +175,12 @@ Packages for every Arch installation.
 ## Gaming
 
 - [`steam`](https://archlinux.org/packages/multilib/x86_64/steam/) (Game Distribution Platform)
-- [`multimc-bin` (AUR)](https://aur.archlinux.org/packages/multimc-bin) (Minecraft Launcher)
+- [`prismlauncher`](https://archlinux.org/packages/extra/x86_64/prismlauncher/) (Minecraft Launcher)
 
 ## Miscs
 
 - [`hyprland`]() (Hyprland)
-- [`nocatlia`]() (Shell)
+- [`noctalia`]() (Shell)
 - [`ly`]() (Display Manager)
 - [`xdg-desktop-portal`]() (Portal)
 - [`xdg-desktop-portal-hyprland`]() (Portal-Hyprland)
