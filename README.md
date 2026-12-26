@@ -206,4 +206,5 @@ Packages for every Arch installation.
 - [`breeze-gtk`]() (Breeze GTK Theme)
 - [`fastfetch`]() (Fetch the System)
 - [`flatpak`]() (Flatpak  --  flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo)
+- [`kdeconnect`]() (KDE Connect)
 - [`google-chrome` (AUR)]() (Browser)
