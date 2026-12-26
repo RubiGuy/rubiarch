@@ -24,9 +24,10 @@ Packages for every Arch installation.
 ## Essential
 
 - [`neovim`](https://archlinux.org/packages/extra/x86_64/neovim/) (Text Editor)
+- [`nano`](https://archlinux.org/packages/core/x86_64/nano/) (Text Editor)
 - [`git`](https://archlinux.org/packages/extra/x86_64/git/) (Version Control)
 - [`tmux`](https://archlinux.org/packages/community/x86_64/tmux/) (Terminal Multiplexer)
-- [`htop`](https://archlinux.org/packages/extra/x86_64/htop/) (Process Manager)
+- [`btop`](https://archlinux.org/packages/extra/x86_64/btop/) (Process Manager)
 - [`python`](https://archlinux.org/packages/core/x86_64/python/) (Scripting Language)
 - [`sudo`](https://archlinux.org/packages/core/x86_64/sudo/) (Run as Root)
 - [`zsh`](https://archlinux.org/packages/extra/x86_64/zsh/) (Shell)
@@ -121,6 +122,7 @@ Packages for every Arch installation.
 - [`firefox`](https://archlinux.org/packages/extra/x86_64/firefox/) (Web Browser)
 - [`thunderbird`](https://archlinux.org/packages/extra/x86_64/thunderbird/) (Mail Client)
 - [`discord`](https://archlinux.org/packages/community/x86_64/discord/) (Voice and Text Chat)
+- [`qbittorrent`](https://archlinux.org/packages/extra/x86_64/qbittorrent/) (Torrent Client)
 - [`signal-desktop`](https://archlinux.org/packages/community/x86_64/signal-desktop/) (Messenger)
 - [`mattermost-desktop-bin` (AUR)](https://aur.archlinux.org/packages/mattermost-desktop-bin) (Text Chat)
 - [`zulip-desktop-bin` (AUR)](https://aur.archlinux.org/packages/zulip-desktop-bin) (Text Chat)
@@ -144,7 +146,9 @@ Packages for every Arch installation.
 ## Fonts
 
 - [`ttf-liberation`](https://archlinux.org/packages/community/any/ttf-liberation/) (Arial/Times New Roman/Courier New replacement)
-- [`ttf-jetbrains-mono`](https://archlinux.org/packages/community/any/ttf-jetbrains-mono/) (Typeface for developers)
+- [`ttf-jetbrains-mono-nerd`](https://archlinux.org/packages/extra/any/ttf-jetbrains-mono-nerd/) (Typeface for developers)
+- [`noto-fonts`](https://archlinux.org/packages/extra/any/noto-fonts/) (Noto Fonts)
+- [`noto-fonts-emoji`](https://archlinux.org/packages/extra/any/noto-fonts-emoji/) (Noto Fonts)
 - [`ttf-font-awesome`](https://archlinux.org/packages/community/any/ttf-font-awesome/) (Icon font)
 
 ## Audio/Video
@@ -172,3 +176,34 @@ Packages for every Arch installation.
 
 - [`steam`](https://archlinux.org/packages/multilib/x86_64/steam/) (Game Distribution Platform)
 - [`multimc-bin` (AUR)](https://aur.archlinux.org/packages/multimc-bin) (Minecraft Launcher)
+
+## Miscs
+
+- [`hyprland`]().(Hyprland)
+- [`nocatlia`]().(Shell)
+- [`ly`]().(Display Manager)
+- [`xdg-desktop-portal`]().(Portal)
+- [`xdg-desktop-portal-hyprland`]().(Portal-Hyprland)
+- [`hyprpolkitagent`]().(Polkit agent)
+- [`polkit`]().(Polkit)
+- [`uwsm`]().(uwsm-Hyprland)
+- [`kitty`]().(Terminal Emulator)
+- [`mesa-utils`]().(Just install)
+- [`vulkan-tools`]().(Just install)
+- [`dolphin`]().(File Manager)
+- [`gwenview`]().(Image Viewer)
+- [`file-roller`]().(Compact File Manager)
+- [`mpv`]().(Video Player)
+- [`kate`]().(Text Editor)
+- [`gnome-disks-utility`]().(Disks Utility)
+- [`gnome-clocks`]().(Clock Utility)
+- [`gnome-calculator`]().(Calculator Utility)
+- [`nwg-look`]().(GTK Theming)
+- [`qt6ct-kde` (AUR)]().(QT Theming)
+- [`qt5ct-kde` (AUR)]().(QT Theming)
+- [`kvantum`]().(QT Theming)
+- [`breeze`]().(Breeze Theme)
+- [`breeze-gtk`]().(Breeze GTK Theme)
+- [`fastfetch`]().(Fetch the System)
+- [`flatpak`]().(Flatpak  --  flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo)
+- [`google-chrome` (AUR)]().(Browser)
