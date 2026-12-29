@@ -198,6 +198,7 @@ Packages for every Arch installation.
 - [`gnome-disks-utility`]() (Disks Utility)
 - [`gnome-clocks`]() (Clock Utility)
 - [`gnome-calculator`]() (Calculator Utility)
+- [`gnome-keyring`]() (Gnome Keyring)
 - [`nwg-look`]() (GTK Theming)
 - [`qt6ct-kde` (AUR)]() (QT Theming)
 - [`qt5ct-kde` (AUR)]() (QT Theming)
