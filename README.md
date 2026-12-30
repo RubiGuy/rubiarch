@@ -176,6 +176,7 @@ Packages for every Arch installation.
 
 - [`steam`](https://archlinux.org/packages/multilib/x86_64/steam/) (Game Distribution Platform)
 - [`prismlauncher`](https://archlinux.org/packages/extra/x86_64/prismlauncher/) (Minecraft Launcher)
+- [`protonplus` (FLATPAK)](https://flathub.org/en/apps/com.vysp3r.ProtonPlus) (Proton Manager)
 
 ## Miscs
 
