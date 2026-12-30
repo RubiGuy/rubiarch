@@ -210,3 +210,5 @@ Packages for every Arch installation.
 - [`flatpak`]() (Flatpak  --  flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo)
 - [`kdeconnect`]() (KDE Connect)
 - [`google-chrome` (AUR)]() (Browser)
+- [`bibata-cursor-theme-bin` (AUR)]() (Cursour Theme)
+- [`papirus-icon-theme`]() (Icon Theme)
